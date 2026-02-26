@@ -1,0 +1,97 @@
+Config file used:
+default_config.yaml
+run_crpropa_em_cascade.py:  88 ---    INFO: os.listdir: ['17289.DK1rg3']
+run_crpropa_em_cascade.py:  96 ---    INFO: out: b'/hb/home/iamackay/simCRpropa/simCRpropa/output/_scratch/106767.I2eu2S\n'
+run_crpropa_em_cascade.py:  97 ---    INFO: err: None
+run_crpropa_em_cascade.py: 108 ---    INFO: tmpdir is /hb/home/iamackay/simCRpropa/simCRpropa/output/_scratch/106767.I2eu2S.
+run_crpropa_em_cascade.py: 153 ---    INFO: Host name: node-115
+run_crpropa_em_cascade.py: 157 ---    INFO: tmpdir: /hb/home/iamackay/simCRpropa/simCRpropa/output/_scratch/106767.I2eu2S, job_id: 0
+run_crpropa_em_cascade.py: 159 ---    INFO: Entering directory /hb/home/iamackay/simCRpropa/simCRpropa/output/_scratch/106767.I2eu2S
+run_crpropa_em_cascade.py: 160 ---    INFO: PWD is /home/iamackay/simCRpropa
+sim_crpropa.py: 398 ---    INFO: Set step length(s) to 0.3 pc
+sim_crpropa.py: 401 ---    INFO: Setting up cosmology with h=0.71 and Omega_matter=0.27
+sim_crpropa.py: 474 ---    INFO: outdir: /hb/home/iamackay/simCRpropaVoids/simCRpropa/output/test/z0.050/th_jet0.1/th_obs0.0/inj_powlaw-1.5/boris_push/Bcell1.00e-13/scale50.00/maxStep0.001
+sim_crpropa.py: 475 ---    INFO: outfile for photons: /hb/home/iamackay/simCRpropaVoids/simCRpropa/output/test/z0.050/th_jet0.1/th_obs0.0/inj_powlaw-1.5/boris_push/Bcell1.00e-13/scale50.00/maxStep0.001/casc_00000.dat
+run_crpropa_em_cascade.py: 169 ---    INFO: writing output file to : /hb/home/iamackay/simCRpropa/simCRpropa/output/_scratch/106767.I2eu2S/casc_00000.dat
+run_crpropa_em_cascade.py: 170 ---    INFO: and will copy it to : /hb/home/iamackay/simCRpropaVoids/simCRpropa/output/test/z0.050/th_jet0.1/th_obs0.0/inj_powlaw-1.5/boris_push/Bcell1.00e-13/scale50.00/maxStep0.001
+sim_crpropa.py: 483 ---    INFO: Setting up B field with type: cell
+sim_crpropa.py: 137 ---    INFO: Using random seed=2541004132
+sim_crpropa.py: 143 ---    INFO: vgrid: nx = 5, ny = 5, nz = 5
+sim_crpropa.py: 157 ---    INFO: Last x-component random unit vector in grid: (0.39030577522665055)
+sim_crpropa.py: 158 ---    INFO: Last random unit vector in grid: ((0.39030577522665055, 0.3155993391280527, 0.4749820178429627))
+sim_crpropa.py: 511 ---    INFO: Box spacing for cell-like B field: 50.0 Mpc with 5^3 cells
+sim_crpropa.py: 512 ---    INFO: B field initialized
+sim_crpropa.py: 596 ---    INFO: B(10 Mpc, 0, 0)=Vector(4.02246E-05, 2.06218E-06, 2.00647E-05) nG
+sim_crpropa.py: 597 ---    INFO: vgrid extension: 250.0 Mpc
+sim_crpropa.py: 790 ---    INFO: Using BP propagation module
+sim_crpropa.py: 835 ---    INFO: Using forward approx: True (if this is false, simulation will be slower!)
+sim_crpropa.py: 856 ---    INFO: modules initialized
+sim_crpropa.py: 755 ---    INFO: Using power spectrum E^-1.5
+sim_crpropa.py: 774 ---    INFO: source initialized
+sim_crpropa.py: 673 ---    INFO: Saving photon output to /hb/home/iamackay/simCRpropa/simCRpropa/output/_scratch/106767.I2eu2S/casc_00000.dat
+sim_crpropa.py: 709 ---    INFO: Photon observer and output initialized
+sim_crpropa.py: 891 ---    INFO: The minimum electron / positron rigidity should be <~ 55.57839648217399 GV
+sim_crpropa.py: 899 ---    INFO: Set minimum rigidity to 50.0 GV
+sim_crpropa.py: 907 ---    INFO: breaking conditions initialized
+run_crpropa_em_cascade.py: 190 ---    INFO: Cosmic ray source
+    SourceTag: 1    SourceRedshift: Redshift z = 0.05
+    SourcePosition: 0 0 0 Mpc
+    SourceEmissionCone: Jetted emission in direction = 1 0 0 with half-opening angle = 0.00174533 rad
+    SourcePowerLawSpectrum: Random energy E = 1e-10 - 2e-05 EeV, dN/dE ~ E^-1.5
+    SourceParticleType: 22
+
+run_crpropa_em_cascade.py: 192 ---    INFO: ModuleList
+  Propagation in magnetic fields using the adaptive Boris push method. Target error: 1e-09, Minimum Step: 0.0003 kpc, Maximum Step: 1 kpc
+  FutureRedshift: h0 = 0.71, omegaL = 0.73, omegaM = 0.27
+  EMInverseComptonScattering: CMB
+  EMPairProduction: CMB
+  EMDoublePairProduction: CMB
+  EMTripletPairProduction: CMB
+  EMInverseComptonScattering: IRB_Saldana21
+  EMPairProduction: IRB_Saldana21
+  EMDoublePairProduction: IRB_Saldana21
+  EMTripletPairProduction: IRB_Saldana21
+  Synchrotron radiation for specified magnetic field, synchrotron photons E > 1e+06 eVthinning parameter: 4.6769e-310
+  Minimum energy: 1e-10 EeV, Flag: 'Rejected' -> '', MakeInactive: yes
+  Observer
+    ObserverSurface: << Sphere: 
+   Center: 0 0 0
+   Radius: 6.44774e+24
+
+
+    ObserverElectronVeto
+
+    ObserverNucleusVeto
+    Flag: '' -> ''
+    MakeInactive: yes
+    Action: TextOutput, clone: no
+  Maximum trajectory length: 413 Mpc, Flag: 'Rejected' -> '', MakeInactive: yes
+  Observer positions: 
+
+  Minimum redshift: -0.001, Flag: 'Rejected' -> '', MakeInactive: yes
+  Minimum rigidity: 3.12075e+11 EeV, Flag: 'Rejected' -> '', MakeInactive: yes
+
+run_crpropa_em_cascade.py: 193 ---    INFO: Observer
+    ObserverSurface: << Sphere: 
+   Center: 0 0 0
+   Radius: 6.44774e+24
+
+
+    ObserverElectronVeto
+
+    ObserverNucleusVeto
+    Flag: '' -> ''
+    MakeInactive: yes
+    Action: TextOutput, clone: no
+run_crpropa_em_cascade.py: 200 ---    INFO: Running simulation for 100.0 particle(s), saving output to /hb/home/iamackay/simCRpropa/simCRpropa/output/_scratch/106767.I2eu2S/casc_00000.dat
+sim_crpropa.py: 755 ---    INFO: Using power spectrum E^-1.5
+sim_crpropa.py: 774 ---    INFO: source initialized
+crpropa::ModuleList: Number of Threads: 1
+Run ModuleList
+  Started Wed Feb 25 11:21:10 2026 : [>         ]   1%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [>         ]   2%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [>         ]   3%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [>         ]   4%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [>         ]   5%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [>         ]   6%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [>         ]   7%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [>         ]   8%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [>         ]   9%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=>        ]  10%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=>        ]  11%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=>        ]  12%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=>        ]  13%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=>        ]  14%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=>        ]  15%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=>        ]  16%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=>        ]  17%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=>        ]  18%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=>        ]  19%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [==>       ]  20%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [==>       ]  21%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [==>       ]  22%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [==>       ]  23%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [==>       ]  24%    Finish in: 00:00:03   Started Wed Feb 25 11:21:10 2026 : [==>       ]  25%    Finish in: 00:00:03   Started Wed Feb 25 11:21:10 2026 : [==>       ]  26%    Finish in: 00:00:02   Started Wed Feb 25 11:21:10 2026 : [==>       ]  27%    Finish in: 00:00:02   Started Wed Feb 25 11:21:10 2026 : [==>       ]  28%    Finish in: 00:00:02   Started Wed Feb 25 11:21:10 2026 : [==>       ]  29%    Finish in: 00:00:02   Started Wed Feb 25 11:21:10 2026 : [===>      ]  30%    Finish in: 00:00:02   Started Wed Feb 25 11:21:10 2026 : [===>      ]  31%    Finish in: 00:00:02   Started Wed Feb 25 11:21:10 2026 : [===>      ]  32%    Finish in: 00:00:02   Started Wed Feb 25 11:21:10 2026 : [===>      ]  33%    Finish in: 00:00:02   Started Wed Feb 25 11:21:10 2026 : [===>      ]  34%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [===>      ]  35%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [===>      ]  36%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [===>      ]  37%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [===>      ]  38%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [===>      ]  39%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [====>     ]  40%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [====>     ]  41%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [====>     ]  42%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [====>     ]  43%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [====>     ]  44%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [====>     ]  45%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [====>     ]  46%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [====>     ]  47%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [====>     ]  48%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [====>     ]  49%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [=====>    ]  50%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [=====>    ]  51%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=====>    ]  52%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=====>    ]  52%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [=====>    ]  54%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [=====>    ]  55%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [=====>    ]  56%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [=====>    ]  57%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [=====>    ]  58%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [=====>    ]  58%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [======>   ]  60%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [======>   ]  61%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [======>   ]  62%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [======>   ]  63%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [======>   ]  64%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [======>   ]  65%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [======>   ]  66%    Finish in: 00:00:01   Started Wed Feb 25 11:21:10 2026 : [======>   ]  67%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [======>   ]  68%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [======>   ]  69%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=======>  ]  70%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=======>  ]  71%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=======>  ]  72%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=======>  ]  73%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=======>  ]  74%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=======>  ]  75%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=======>  ]  76%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=======>  ]  77%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=======>  ]  78%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=======>  ]  79%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [========> ]  80%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [========> ]  81%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [========> ]  82%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [========> ]  83%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [========> ]  84%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [========> ]  85%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [========> ]  86%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [========> ]  87%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [========> ]  88%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [========> ]  89%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=========>]  90%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=========>]  91%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=========>]  92%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=========>]  93%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=========>]  94%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=========>]  95%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=========>]  96%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=========>]  97%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=========>]  98%    Finish in: 00:00:00   Started Wed Feb 25 11:21:10 2026 : [=========>]  99%    Finish in: 00:00:00 run_crpropa_em_cascade.py: 215 ---    INFO: Simulating bin 1 / 1 took 3.3399834632873535 s
+run_crpropa_em_cascade.py: 222 ---    INFO: Total simulation took 3.341118335723877 s
+run_crpropa_em_cascade.py: 240 ---    INFO: Processing /hb/home/iamackay/simCRpropa/simCRpropa/output/_scratch/106767.I2eu2S/casc_00000.dat
+  attrs.py: 205 ---   DEBUG: Creating converter from 5 to 3
+  utils.py: 419 ---    INFO: copied /hb/home/iamackay/simCRpropa/simCRpropa/output/_scratch/106767.I2eu2S/casc_00000.hdf5 to /hb/home/iamackay/simCRpropaVoids/simCRpropa/output/test/z0.050/th_jet0.1/th_obs0.0/inj_powlaw-1.5/boris_push/Bcell1.00e-13/scale50.00/maxStep0.001
+  Started Wed Feb 25 11:21:10 2026 : [[1;32m Finished [0m] 100%    Needed: 00:00:03  - Finished at Wed Feb 25 11:21:13 2026
+
